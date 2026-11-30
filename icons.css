@@ -1,0 +1,59 @@
+/* Сгенерировано gen.py: иконки Font Awesome (шрифты лежат в assets/static/…). */
+@font-face{font-family:"TT-icons";font-style:normal;font-weight:900;font-display:block;
+  src:url(assets/static/assets/shared/vendor/fontawesome/webfonts/fa-solid-900.woff2) format("woff2")}
+@font-face{font-family:"TT-icons-brands";font-style:normal;font-weight:400;font-display:block;
+  src:url(assets/static/assets/shared/vendor/fontawesome/webfonts/fa-brands-400.woff2) format("woff2")}
+html.icons-solid i.fa-arrow-right::before{content:"\f061"}
+html.icons-solid i.fa-arrow-left::before{content:"\f060"}
+html.icons-solid i.fa-arrow-up-right-from-square::before{content:"\f08e"}
+html.icons-solid i.fa-download::before{content:"\f019"}
+html.icons-solid i.fa-file-lines::before{content:"\f15c"}
+html.icons-solid i.fa-user-tie::before{content:"\f508"}
+html.icons-solid i.fa-microphone::before{content:"\f130"}
+html.icons-solid i.fa-book-open::before{content:"\f518"}
+html.icons-solid i.fa-user-group::before{content:"\f500"}
+html.icons-solid i.fa-toolbox::before{content:"\f552"}
+html.icons-solid i.fa-headset::before{content:"\f590"}
+html.icons-solid i.fa-comments::before{content:"\f086"}
+html.icons-solid i.fa-bolt::before{content:"\f0e7"}
+html.icons-solid i.fa-at::before{content:"\40"}
+html.icons-solid i.fa-wifi::before{content:"\f1eb"}
+html.icons-solid i.fa-users::before{content:"\f0c0"}
+html.icons-solid i.fa-user-plus::before{content:"\f234"}
+html.icons-solid i.fa-star::before{content:"\f005"}
+html.icons-solid i.fa-route::before{content:"\f4d7"}
+html.icons-solid i.fa-person-walking-arrow-right::before{content:"\e552"}
+html.icons-solid i.fa-layer-group::before{content:"\f5fd"}
+html.icons-solid i.fa-laptop::before{content:"\f109"}
+html.icons-solid i.fa-hashtag::before{content:"\23"}
+html.icons-solid i.fa-file-contract::before{content:"\f56c"}
+html.icons-solid i.fa-coins::before{content:"\f51e"}
+html.icons-solid i.fa-clock::before{content:"\f017"}
+html.icons-solid i.fa-clipboard-check::before{content:"\f46c"}
+html.icons-solid i.fa-circle-exclamation::before{content:"\f06a"}
+html.icons-solid i.fa-bullhorn::before{content:"\f0a1"}
+html.icons-brands i.fa-telegram::before{content:"\f2c6"}
+html.icons-brands i.fa-tiktok::before{content:"\e07b"}
+html.icons-brands i.fa-instagram::before{content:"\f16d"}
+html.icons-brands i.fa-windows::before{content:"\f17a"}
+html.icons-brands i.fa-apple::before{content:"\f179"}
+html.icons-brands i.fa-android::before{content:"\f17b"}
+html.icons-solid i.fa-arrows-rotate::before{content:"\f021"}
+html.icons-solid i.fa-building::before{content:"\f1ad"}
+html.icons-solid i.fa-bullseye::before{content:"\f140"}
+html.icons-solid i.fa-champagne-glasses::before{content:"\f79f"}
+html.icons-solid i.fa-comment-dots::before{content:"\f4ad"}
+html.icons-solid i.fa-envelope-open-text::before{content:"\f658"}
+html.icons-solid i.fa-fire::before{content:"\f06d"}
+html.icons-solid i.fa-inbox::before{content:"\f01c"}
+html.icons-solid i.fa-list-check::before{content:"\f0ae"}
+html.icons-solid i.fa-magnifying-glass-plus::before{content:"\f00e"}
+html.icons-solid i.fa-map-location-dot::before{content:"\f5a0"}
+html.icons-solid i.fa-passport::before{content:"\f5ab"}
+html.icons-solid i.fa-people-group::before{content:"\e533"}
+html.icons-solid i.fa-robot::before{content:"\f544"}
+html.icons-solid i.fa-sack-dollar::before{content:"\f81d"}
+html.icons-solid i.fa-shield-halved::before{content:"\f3ed"}
+html.icons-solid i.fa-sliders::before{content:"\f1de"}
+html.icons-solid i.fa-table-list::before{content:"\f00b"}
+html.icons-solid i.fa-wand-magic-sparkles::before{content:"\e2ca"}
